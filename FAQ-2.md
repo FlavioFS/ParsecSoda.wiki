@@ -4,7 +4,7 @@ If you want custom SFX, then...
 ![SFX image](https://i.postimg.cc/rprVjLFW/sfx.png)
   1. Go to your build folder and create a sub-folder named *custom* (for instance, *x64/Release/sfx/custom*).  
   2. In that folder, put all of your custom sound effects in \*.wav format.  
-  3. Copy the file [_sfx-sample.json](_sfx-sample.json) to that folder and rename it to **_sfx.json**.  
+  3. Copy the file [_sfx-sample.json](https://github.com/FlavioFS/ParsecSoda/blob/master/ParsecSoda/sfx/_sfx-sample.json) to that folder and rename it to **_sfx.json**.  
   4. Open the file and list all of the sound effects you want to use and fill all key fields.  
   5. The sound list will be loaded next time you start ParsecSoda (no need to rebuild the application).
 
