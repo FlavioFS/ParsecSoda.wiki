@@ -1,6 +1,7 @@
 # 2. How do I create custom sound effects?
 If you want custom SFX, then...
 
+![SFX image](https://i.postimg.cc/rprVjLFW/sfx.png)
   1. Go to your build folder and create a sub-folder named *custom* (for instance, *x64/Release/sfx/custom*).  
   2. In that folder, put all of your custom sound effects in \*.wav format.  
   3. Copy the file [_sfx-sample.json](_sfx-sample.json) to that folder and rename it to **_sfx.json**.  
