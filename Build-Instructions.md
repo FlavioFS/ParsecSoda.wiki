@@ -1,7 +1,7 @@
 # :construction_worker: Build Instructions
 The building process is not trivial, so I'll guide you through the process and prevent the major caveats.
 
-  1. Download <a href="https://visualstudio.microsoft.com/pt-br/vs/community/" target="_blank">Visual Studio Community 2019</a>.  
+  1. Download [Visual Studio Community 2019](https://visualstudio.microsoft.com/pt-br/vs/community/).  
   2. Install the C++ development packages.  
 ![](https://i.postimg.cc/R08yw13g/vs1.png)  
   3. Pay attention to the checkboxes at the right, you don't need all of them and you can save a lot of disk space by unchecking some of them. I can't tell for sure which ones are expressly required, but most of them are unimportant.
