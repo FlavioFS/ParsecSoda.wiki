@@ -6,3 +6,4 @@
  + [3. The volume of sound effects is too loud!!](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-3)
  + [4. I have audio glitches.](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-4)
  + [5. My window disappeared! I start ParsecSoda and nothing shows up anymore!](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-5)
+ + [6. Streaming copyright content](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-6)
