@@ -1,4 +1,4 @@
-<h1 name="metrix-home" align="center">
+<h1 name="home" align="center">
 	<img align="center" src="https://raw.githubusercontent.com/FlavioFS/ParsecSoda/master/github/logo.png">
     <br>
 	Parsec Soda
@@ -9,7 +9,7 @@ Welcome to the ParsecSoda wiki!
 </h3>
 
 # Summary:
- + [Build Instructions]()
+ + [Build Instructions](https://github.com/FlavioFS/ParsecSoda/wiki/Build)
  + FAQ  
    [1. How do I edit user preferences manually?](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-1)  
    [2. How do I create custom sound effects?](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-2)  
