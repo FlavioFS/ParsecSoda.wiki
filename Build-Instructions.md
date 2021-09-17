@@ -1,4 +1,4 @@
-# :construction_worker: Build Instructions
+# Build Instructions
 The building process is not trivial, so I'll guide you through the process and prevent the major caveats.
 
   1. Download [Visual Studio Community 2019](https://visualstudio.microsoft.com/pt-br/vs/community/).  
