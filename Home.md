@@ -9,7 +9,7 @@ Welcome to the ParsecSoda wiki!
 </h3>
 
 # Summary:
- + [Build Instructions](https://github.com/FlavioFS/ParsecSoda/wiki/Build)
+ + [Build Instructions](https://github.com/FlavioFS/ParsecSoda/wiki/Build-Instructions)
  + FAQ  
    [1. How do I edit user preferences manually?](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-1)  
    [2. How do I create custom sound effects?](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-2)  
