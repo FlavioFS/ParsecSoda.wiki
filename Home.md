@@ -11,6 +11,7 @@ Welcome to the ParsecSoda wiki!
 # Summary:
  + [Build Instructions](https://github.com/FlavioFS/ParsecSoda/wiki/Build-Instructions)
  + FAQ  
+   [My virtual gamepads won't connect!!](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-0)
    [How do I edit user preferences manually?](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-1)  
    [How do I create custom sound effects?](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-2)  
    [The volume of sound effects is too loud!!](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-3)  
