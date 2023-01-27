@@ -1,4 +1,4 @@
-# 2. How do I create custom sound effects?
+# How do I create custom sound effects?
 If you want custom SFX, then...
 
 ![SFX image](https://i.postimg.cc/rprVjLFW/sfx.png)
