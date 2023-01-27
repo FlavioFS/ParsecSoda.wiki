@@ -1,4 +1,4 @@
-# 5. My window disappeared! I start ParsecSoda and nothing shows up anymore!
+# My window disappeared! I start ParsecSoda and nothing shows up anymore!
 *Be not afraid.* 👁👁👁👄👁👁👁
 
 For our convenience, ParsecSoda caches window size and position. BUT. Sometimes (rarely) Windows fails to render the window or some error occurs and ParsecSoda accidentaly saves an invalid window size - like (0, 0) - or an invalid window position - like (32767, 32767).
