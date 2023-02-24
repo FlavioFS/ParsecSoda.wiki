@@ -18,3 +18,4 @@ Welcome to the ParsecSoda wiki!
    [I have audio glitches.](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-4)  
    [My window disappeared! I start ParsecSoda and nothing shows up anymore!](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-5)  
    [Streaming copyright content](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-6)  
+   [Master of Puppets is getting blocked by the game I'm running.](https://github.com/FlavioFS/ParsecSoda/wiki/FAQ-7)  
