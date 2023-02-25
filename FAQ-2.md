@@ -2,7 +2,8 @@
 If you want custom SFX, then...
 
 ## From v1.2.4 and on
-The folder has moved to **%APPDATA%/ParsecSoda/sfx** from *./sfx/custom* (no "custom" anymore and now independent from the Soda executable folder).
+The folder has moved to **%APPDATA%/ParsecSoda/sfx** from *./sfx/custom*  
+(no "custom" anymore and now independent from the Soda executable folder).
 
 ## Before v1.2.4
 ![SFX image](https://i.postimg.cc/rprVjLFW/sfx.png)
