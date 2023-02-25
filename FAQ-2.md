@@ -1,6 +1,10 @@
 # How do I create custom sound effects?
 If you want custom SFX, then...
 
+## From v1.2.4 and on
+The folder has moved to **%APPDATA%/ParsecSoda/sfx** from *./sfx/custom* (no "custom" anymore and now independent from the Soda executable folder).
+
+## Before v1.2.4
 ![SFX image](https://i.postimg.cc/rprVjLFW/sfx.png)
   1. Go to your build folder and create a sub-folder named *custom* (for instance, *x64/Release/sfx/custom*).  
   2. In that folder, put all of your custom sound effects in \*.wav format.  
@@ -8,7 +12,7 @@ If you want custom SFX, then...
   4. Open the file and list all of the sound effects you want to use and fill all key fields.  
   5. The sound list will be loaded next time you start ParsecSoda (no need to rebuild the application).
 
-### _sfx.json keys explained:
+## _sfx.json keys explained:
 | Key | What it does |
 | :------- | :----- |
 | tag | SFX command will use this to identify what sound to play (e.g.: !sfx tag). |
